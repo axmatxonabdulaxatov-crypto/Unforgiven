@@ -1,0 +1,20 @@
+Unforgiven namunasi - ko'rsatish tartibi
+Kerak: kompyuter (Python 3, Android Studio), Android 10+ telefon, ikkinchi telefon.
+Kompyuter va telefon bitta Wi-Fi tarmog'ida bo'lsin.
+
+1. server papkasida: python server.py   Kompyuterda oching: http://localhost:8000
+2. Android Studio -> Open -> Unforgiven papkasi. Telefonda USB debugging yoqing, Run bosing.
+3. Ilovada server manzilini yozing: http://KOMPYUTER_IP:8000 (IP: Windows'da ipconfig).
+4. "Himoyani yoqish" ni bosing, bildirishnomaga ruxsat bering.
+
+Namoyish:
+A. Ikkinchi telefondan qo'ng'iroq qiling (kontaktda bo'lmasin) -> ogohlantirish chiqadi.
+B. Shu raqamni yozib "Firibgar deb xabar berish" -> kompyuter panelida ko'rinadi.
+C. Bloklash uchun 3 ta alohida qurilma kerak. Namoyishda qolgan 2 tasini kompyuterdan yuboring
+   (Windows PowerShell, raqamni almashtiring):
+   irm http://localhost:8000/report -Method Post -Body '{"number":"901234567","device":"test2"}'
+   irm http://localhost:8000/report -Method Post -Body '{"number":"901234567","device":"test3"}'
+   Ko'rsatayotganda bular sinov shikoyatlari ekanini ayting.
+D. Ilovada "Umumiy ro'yxatni yangilash", keyin qo'ng'iroq qiling -> rad etiladi.
+
+Bu namuna: internetga ochiq serverga qo'ymang (himoya va moderatsiya yo'q).
